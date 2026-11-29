@@ -1,7 +1,7 @@
 ---
 published: "2026-10-13"
 added: "2026-11-23"
-modified: "2026-11-24"
+modified: "2026-11-29"
 authors: Kaizhen Wang, Yifei Liu, Xinyi Du, Rui He, Qi Chen, Ping Liu, Fang Wu, Zhenhang Yu
 abstract: "No abstract available."
 ---
@@ -114,6 +114,295 @@ China currently lacks unified nomenclature standards for new biomedical technolo
 
 
 ### Methods and Procedures
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Delphi method</span>
+([1](zotero://open-pdf/library/items/EQLMIM8D?page=1&annotation=7CRMX6Z3))
+
+
+
+
+
+Obtaining expert consensus through iterative anonymous consultation.
+
+
+
+
+
+<span style="color:
+#FFF176;">
+First, the task force systematically retrieved relevant literature published between January 2018 and January 2026</span>
+([1](zotero://open-pdf/library/items/EQLMIM8D?page=1&annotation=YAFT5TYK))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+databases including PubMed, Web of Science, China National Knowledge Infrastructure (CNKI), and Wanfang Medical Data</span>
+([1](zotero://open-pdf/library/items/EQLMIM8D?page=1&annotation=IZRKMLE7))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+organizations such as the International Organization for Standardization (ISO), ISCT, the U.S. Food and Drug Administration (FDA), and China’s National Medical Products Administration (NMPA)</span>
+([1](zotero://open-pdf/library/items/EQLMIM8D?page=1&annotation=AWIFP9WQ))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Second, we employed the Delphi method to conduct two rounds of consultation on the draft. In March 2026, the task force invited 44 experts from 37 institutions, drawn from fields such as cells and their derivatives, gene therapy, microbial therapy, and brain–computer interfaces, to anonymously rate the level of agreement with each consensus item on a 1–5 scale and to provide revision comments</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=EMKZLWMT))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+consensus threshold was set at ≥75%</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=FYM9AKFZ))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Finally, an on-site expert panel meeting was convened to vote on and revise the contentious clauses</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=UFQ2EWIB))
+
+
+
+
+
+
+
+
+
+
+### Naming Recommendations
+
+
+
+
+
+
+
+
+
+
+### Core principles of nomenclature
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+five core principles</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=LWWUGM9Q))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+First is scientificity: Nomenclature must precisely encompass core technological elements such as vectors, cell types, and modification strategies, clearly corresponding to the mechanism of action and indication</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=DR9USEVZ))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Second, standardization: Strictly adopt the standard terms in the Common Clinical Medical Terms issued by the National Health Commission of the People’s Republic of China</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=MV5M9CXE))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Third, systematization: Establish a clearly hierarchical structured naming framework that ensures a logically consistent combination of core elements, facilitating both categorical classification and future expansion of technologies</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=66M29QSM))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Fourth, uniqueness: Ensure that each technology corresponds to only one standard name, thus avoiding confusion of “one term for multiple technologies” or “multiple terms for one technology”</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=3EU4XXRJ))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Fifth, compatibility: Nomenclature must align with international naming conventions, such as International Non-proprietary Names (INN), while also meeting domestic regulatory requirements for pharmaceuticals and medical devices</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=FD2UDNPU))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+unified naming format:</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=STU9TR7Q))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+New [Major Technology Category] Technology of [Route of Administration] for Treating/Using in [Target Disease/Indication] with [Core Technological Element Characteristics]</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=V7XFCC9E))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+“core technological element characteristics”encompasses vector type, cell source, microbial species, and other specific elements</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=CZER5XXF))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+“route of administration”  specifies the mode of delivery, implantation, or intervention</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=8EN9I6Q9))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+“target disease/indication” adopts standardized disease nomenclature</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=XKRFK8IW))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+“technical category” is divided into gene therapy, cells and their derivatives, tissues and organs, microorganisms, and brain–computer interfaces.</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=36NYSV8S))
 
 
 
