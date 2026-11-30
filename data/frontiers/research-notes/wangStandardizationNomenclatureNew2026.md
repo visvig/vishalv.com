@@ -1,7 +1,7 @@
 ---
 published: "2026-10-13"
 added: "2026-11-23"
-modified: "2026-11-29"
+modified: "2026-11-30"
 authors: Kaizhen Wang, Yifei Liu, Xinyi Du, Rui He, Qi Chen, Ping Liu, Fang Wu, Zhenhang Yu
 abstract: "No abstract available."
 ---
@@ -11,6 +11,7 @@ abstract: "No abstract available."
 [URL](https://www.ovid.com/10.1097/CM9.0000000000004366)
 
 ## Tags
+#✅
 
 
 ## Notes
@@ -254,6 +255,15 @@ five core principles</span>
 
 
 
+1. Scientificity
+
+2. Standardization
+
+3. Systematization
+
+4. Uniqueness
+
+5. Compatibility
 
 
 
@@ -352,6 +362,7 @@ New [Major Technology Category] Technology of [Route of Administration] for Trea
 
 
 
+The naming format
 
 
 
@@ -407,6 +418,196 @@ New [Major Technology Category] Technology of [Route of Administration] for Trea
 
 
 
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+This framework is not intended to replace established terminology and nomenclature systems</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=6FD5M722))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Systematized Nomenclature of Medicine—Clinical Terms (SNOMED CT)</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=5EE48N4U))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Medical Subject Headings (MeSH)</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=4QYKRQ2N))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+World Health Organization International Nonproprietary Names (WHO INN)</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=TRY6T8DB))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+FDA/ European Medicines Agency (EMA)</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=KF9CWBQE))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+ISO terminological principles</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=K9Y92ECC))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+two limitations:</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=9RPKLAJG))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#BA68C8;">
+it does not yet fully cover all emerging technology modalities addressed by the Regulation</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=B4DDPUXW))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#BA68C8;">
+no industry-wide consensus has been reached on core elements, such as novel vector designations</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=G8WQPCCG))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+three practical issues</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=DLK2Y4PR))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#BA68C8;">
+Naming logic for cross-category combination products</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=5TB9FIME))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#BA68C8;">
+relationship between the standard names under this system and INN/United States Adopted Names (USAN), commercialized product names such as Zolgensma and Kymriah</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=C93CGV7D))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#BA68C8;">
+appropriate naming approach when key parameters such as vector serotype have not been determined at early development stages</span>
+([2](zotero://open-pdf/library/items/EQLMIM8D?page=2&annotation=AZ6XPDQ4))
+
+
+
+
+
+
+
+
+
+
+
+![research-notes/images/wangStandardizationNomenclatureNew2026/image-3-x49-y399.png](research-notes/images/wangStandardizationNomenclatureNew2026/image-3-x49-y399.png)
 
 
 
