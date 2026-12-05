@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "research-notes/wangStandardizationNomenclatureNew2026.md",
+                "file": "research-notes/ProposedAmendmentsGene.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "wangStandardizationNomenclatureNew2026"
+              "title": "ProposedAmendmentsGene"
             }
           },
           {
@@ -254,10 +254,13 @@
   },
   "active": "44d6cefec112d762",
   "lastOpenFiles": [
+    "research-notes/wangStandardizationNomenclatureNew2026.md",
+    "research-notes/ProposedAmendmentsGene.md",
+    "research-notes/images/ProposedAmendmentsGene/image-4-x53-y151.png",
+    "research-notes/images/ProposedAmendmentsGene",
     "research-notes/images/wangStandardizationNomenclatureNew2026/image-3-x49-y399.png",
     "research-notes/images/wangStandardizationNomenclatureNew2026",
     "research-notes/xuDrugMedicalTechnology2026.md",
-    "research-notes/wangStandardizationNomenclatureNew2026.md",
     "research-notes/images/xuDrugMedicalTechnology2026/image-6-x58-y495.png",
     "research-notes/images/xuDrugMedicalTechnology2026",
     "research-notes/vermaRegulatoryConvergenceCell2026.md",
@@ -270,8 +273,6 @@
     "research-notes/images/ruffoloDesignHighlyFunctional2025/image-7-x37-y501.png",
     "research-notes/images/ruffoloDesignHighlyFunctional2025/image-7-x254-y607.png",
     "research-notes/images/ruffoloDesignHighlyFunctional2025/image-7-x37-y608.png",
-    "research-notes/images/ruffoloDesignHighlyFunctional2025/image-5-x436-y354.png",
-    "research-notes/images/ruffoloDesignHighlyFunctional2025/image-5-x37-y354.png",
     "research-notes/images/ruffoloDesignHighlyFunctional2025",
     "research-notes/obsidian-templates/research-template.md",
     "research-notes/princeUnderstandingDeepLearning2023.md",
@@ -298,7 +299,6 @@
     "research-notes/caoFixedRepresentationsVocabulary2026.md",
     "research-notes/baekLearningTheorizeWorld2026.md",
     "research-notes/images/teamKimiK3Open2026",
-    "research-notes/images/nielloOptimizingCognitiveEnhancement2026",
-    "research-notes/images/grogerRevisitingPlatonicRepresentation2026"
+    "research-notes/images/nielloOptimizingCognitiveEnhancement2026"
   ]
 }
