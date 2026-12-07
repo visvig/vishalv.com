@@ -12,6 +12,6 @@ Hey, I’m Vishal.
 
 I’m a graduate from the Indian Institute of Technology Madras with dual degrees in mechanical engineering and data science, and I work in the Founder’s Office at [Mandrake Bio](https://www.mandrake.bio/). Previously, I was a Strategy & Business Design Analyst at Monitor Deloitte.
 
-Nowadays, I work alongside engineers and PhDs pushing the frontiers of AI and biology. My focus is on building the company around the science, from strategy and capital to policy and whatever else it takes.
+Nowadays, I work alongside engineers and scientists pushing the frontiers of AI and biology. My focus is on building the company around the science, from strategy and capital to policy and whatever else it takes.
 
 This site is a log of my positions and curiosities. I also keep a few things here that enrich my life, like reading and training.
