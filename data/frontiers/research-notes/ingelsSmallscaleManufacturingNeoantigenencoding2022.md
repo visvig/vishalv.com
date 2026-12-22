@@ -1,7 +1,7 @@
 ---
 published: "2022-02-01"
 added: "2026-12-20"
-modified: "2026-12-21"
+modified: "2026-12-22"
 authors: Joline Ingels, Laurenz De Cock, Rupert L. Mayer, Pam Devreker, Karin Weening, Kelly Heyns, Nele Lootens, Saskia De Smet, Marieke Brusseel, Stijn De Munter, Melissa Pille, Lore Billiet, Glenn Goetgeluk, Sarah Bonte, Hanne Jansen, Sandra Van Lint, Georges Leclercq, Tom Taghon, Björn Menten, Karim Vermaelen, Francis Impens, Bart Vandekerckhove
 abstract: "Messenger RNA (mRNA) has become a promising tool in therapeutic cancer vaccine strategies. Owing to its flexible design and rapid production, mRNA is an attractive antigen delivery format for cancer vaccines targeting mutated peptides expressed in a tumor—the so-called neoantigens. These neoantigens are rarely shared between patients, and inclusion of these antigens in a vaccine requires the production of individual batches of patient-tailored mRNA. The authors have developed MIDRIXNEO, a personalized mRNA-loaded dendritic cell vaccine targeting tumor neoantigens, which is currently being evaluated in a phase 1 clinical study in lung cancer patients. To facilitate this study, the authors set up a Good Manufacturing Practice (GMP)-compliant production process for the manufacture of small batches of personalized neoantigen-encoding mRNA. In this article, the authors describe the complete mRNA production process and the extensive quality assessment to which the mRNA is subjected. Validation runs have shown that the process delivers mRNA of reproducible, high quality. This process is now successfully applied for the production of neoantigen-encoding mRNA for the clinical evaluation of MIDRIXNEO. To the authors’ knowledge, this is the first time that a GMP-based production process of patient-tailored neoantigen mRNA has been described."
 ---
@@ -54,6 +54,8 @@ MIDRIXNEO, a personalized mRNA-loaded dendritic cell vaccine targeting tumor neo
 load DC ex vivo.
 
 
+#MIDRIX
+
 
 
 
@@ -100,6 +102,34 @@ first time that a GMP-based production process of patient-tailored neoantigen mR
 
 <span style="color:
 #FFF176;">
+field of therapeutic cancer vaccines owing to major improvements in mRNA stability and translatability</span>
+([1](zotero://open-pdf/library/items/6ZRSY3R8?page=1&annotation=SYSWNUAG))
+
+
+
+
+
+2 critical mRNA performance properties.
+
+Components of mRNA molecule:
+
+- 5' Cap
+- 5' UTR (Un-Translated Region)
+- CDS (CoDing Sequence)
+- 3' UTR
+- poly (A) tail
+
+CDS is a patient-specific component
+
+
+#CDS
+#UTR
+
+
+
+
+<span style="color:
+#FFF176;">
 common delivery methods of mRNA cancer vaccines are the direct administration of mRNA with or without a carrier and the indirect application by the  adoptive transfer of ex vivo mRNA-transfected dendritic cells (DCs)</span>
 ([1](zotero://open-pdf/library/items/6ZRSY3R8?page=1&annotation=325K2ETS))
 
@@ -133,6 +163,261 @@ Proteins processed into peptides, peptides are displayed on HLA molecules.
 
 
 #HLA
+
+
+
+
+<span style="color:
+#FFF176;">
+favorable safety profile, intrinsic immunostimulatory capacity and easy manufacturing by in vitro transcription (IVT)</span>
+([1](zotero://open-pdf/library/items/6ZRSY3R8?page=1&annotation=L73PRYZL))
+
+
+
+
+
+IVT: producing mRNA from a DNA template outside the body.
+
+
+#IVT
+
+
+
+
+<span style="color:
+#FFF176;">
+epitope</span>
+([1](zotero://open-pdf/library/items/6ZRSY3R8?page=1&annotation=UBXPG3LJ))
+
+
+
+
+
+the peptide / region in antigen that can be recognized by the T-cell / B-cell.
+
+T-cell recognize peptide in complex with HLA, B-cell the antigen via epitope directly.
+
+
+#epitope
+
+
+
+
+<span style="color:
+#FFF176;">
+multiple epitope-encoding sequences can be incorporated into one mRNA construct</span>
+([1](zotero://open-pdf/library/items/6ZRSY3R8?page=1&annotation=XA7M83AZ))
+
+
+
+
+
+polyepitope construct.
+
+
+
+
+
+<span style="color:
+#FFF176;">
+same standardized production process can be applied to produce any mRNA construct</span>
+([1](zotero://open-pdf/library/items/6ZRSY3R8?page=1&annotation=7NEVIFDF))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Neoantigens are mutated peptides that arise as a consequence of non-synonymous somatic mutations in the exome of a tumor</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=2FFSXKUK))
+
+
+
+
+
+non-synonymous mutation: a mutation that changes the amino acid sequence.
+
+somatic mutation: a mutation acquired during person's lifetime.
+
+exome: part of the DNA in tumor cell that's responsible for protein making
+
+Whole-exome sequencing (WES) is done on both tumor and normal cell to compare and identify somatic mutations.
+
+
+#exome
+#somatic-mutation
+
+
+
+
+<span style="color:
+#FFF176;">
+Cancer mutations are rarely shared between different tumors, and neoantigens are therefore mostly unique to a cancer patient</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=NFV62TPY))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+naked neoantigen-encoding mRNA vaccine in patients with metastatic melanoma</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=LD6JI6HP))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+neoantigen vaccine based on mRNA encapsulated in lipid nanoparticles in patients with triple-negative breast cancer</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=D29U53P4))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+naked mRNA was administered to patients with gastrointestinal cancer</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=NNZA67PZ))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+common workflow is used for the design of neoantigen mRNA</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=4THJZAFC))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+A surgically excised tumor or tumor biopsy and healthy blood sample are collected, and extracted DNA of both samples is subjected to next-generation sequencing to identify the tumor-specific mutations</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=8FSLCTJC))
+
+
+
+
+
+Step 1
+
+
+
+
+
+<span style="color:
+#FFF176;">
+A bioinformatics pipeline subsequently selects a set of potential immunogenic peptides based on the expression of the mutated gene in the tumor and the predicted binding affinity of the altered peptides to one (or more) of the HLA class I allotypes of the patient</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=PKXJF75Z))
+
+
+
+
+
+Step 2
+
+Humans have 2 major classes of HLA molecules:
+
+HLA Class 1: HLA-A, HLA-B, HLA-C - Presents to CD8+ killer T cells - Displays peptides from intracellular proteins
+
+HLA Class 2: HLA-DP, HLA-DQ, HLA-DR - Presents to CD4+ helper T cells - Displays peptides from proteins taken up by the cell
+
+Allotype is a specific inherited variant, for ex: HLA-A*02:01
+
+A patient can express up to 6 distinct HLA Class 1 allotype (like slots):
+
+From Mother, Ex:
+
+A*02:01
+B*07:02
+C*07:02
+
+From Father, Ex:
+
+A*24:02
+B*44:02
+C*05:01
+
+
+#allotype
+
+
+
+
+<span style="color:
+#FFF176;">
+To further prioritize predicted HLAbinding peptides, the molecular analysis can be supplemented with mass spectrometry (MS)-based proteomics datasets of HLA-eluted peptides from the patient’s tumor tissue and/or immunological datasets of T-cell reactivity toward these peptides</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=Z3FU5PYY))
+
+
+
+
+
+Step 3
+
+Optional.
+
+
+
+
+
+<span style="color:
+#FFF176;">
+The prioritized neoantigens are then encoded in the mRNA in a tandem minigene (TMG) configuration, consisting of a string of minigenes, each encoding a selected mutated amino acid flanked on both sides by the amino acids of the wild-type protein</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=73MGS2MF))
+
+
+
+
+
+Step 4
+
+Wild type means the reference, non-mutated sequence.
+
+Flanking means surrounding on either side.
+
+This is done because the protein processing machinery needs sequence context to generate relevant peptide for HLA presentation.
+
+Multiple such stretches are joined together into a TMG construct.
+
+
+#TMG
 
 
 
