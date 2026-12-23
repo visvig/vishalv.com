@@ -1,7 +1,7 @@
 ---
 published: "2022-02-01"
 added: "2026-12-20"
-modified: "2026-12-22"
+modified: "2026-12-23"
 authors: Joline Ingels, Laurenz De Cock, Rupert L. Mayer, Pam Devreker, Karin Weening, Kelly Heyns, Nele Lootens, Saskia De Smet, Marieke Brusseel, Stijn De Munter, Melissa Pille, Lore Billiet, Glenn Goetgeluk, Sarah Bonte, Hanne Jansen, Sandra Van Lint, Georges Leclercq, Tom Taghon, Björn Menten, Karim Vermaelen, Francis Impens, Bart Vandekerckhove
 abstract: "Messenger RNA (mRNA) has become a promising tool in therapeutic cancer vaccine strategies. Owing to its flexible design and rapid production, mRNA is an attractive antigen delivery format for cancer vaccines targeting mutated peptides expressed in a tumor—the so-called neoantigens. These neoantigens are rarely shared between patients, and inclusion of these antigens in a vaccine requires the production of individual batches of patient-tailored mRNA. The authors have developed MIDRIXNEO, a personalized mRNA-loaded dendritic cell vaccine targeting tumor neoantigens, which is currently being evaluated in a phase 1 clinical study in lung cancer patients. To facilitate this study, the authors set up a Good Manufacturing Practice (GMP)-compliant production process for the manufacture of small batches of personalized neoantigen-encoding mRNA. In this article, the authors describe the complete mRNA production process and the extensive quality assessment to which the mRNA is subjected. Validation runs have shown that the process delivers mRNA of reproducible, high quality. This process is now successfully applied for the production of neoantigen-encoding mRNA for the clinical evaluation of MIDRIXNEO. To the authors’ knowledge, this is the first time that a GMP-based production process of patient-tailored neoantigen mRNA has been described."
 ---
@@ -54,7 +54,7 @@ MIDRIXNEO, a personalized mRNA-loaded dendritic cell vaccine targeting tumor neo
 load DC ex vivo.
 
 
-#MIDRIX
+#MIDRIX-NEO
 
 
 
@@ -139,7 +139,7 @@ common delivery methods of mRNA cancer vaccines are the direct administration of
 
 carrier like LNP (lipid nanoparticle).
 
-DCs belong to myeloid lineage (not a lymphocyte).
+DCs belong to myeloid lineage (not a lymphocyte, not from lymphoid lineage).
 
 
 #dendritic-cell
@@ -418,6 +418,231 @@ Multiple such stretches are joined together into a TMG construct.
 
 
 #TMG
+
+
+
+
+<span style="color:
+#FFF176;">
+mRNA needs to be manufactured rapidly and on a small scale (1 mg or less)</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=5Y3D3PZW))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+adhere to the regulatory requirements of Good Manufacturing Practice (GMP) standards</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=IBCDUXN3))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Custom-made mRNA of acceptable and fully documented quality is, in the authors’ experience, difficult to obtain commercially within a short time frame</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=H2V56Q6K))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+expression and immunogenicity in antigen-presenting cells, demonstrating that the process allows the production of functional mRNA of reproducible high quality</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=S5EQKF7C))
+
+
+
+
+
+
+
+
+
+
+### Methods
+
+
+
+
+
+
+
+
+
+
+### General overview of the production process
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+first step, a patient-tailored DNA plasmid, which encodes a selected set of neoantigens in a tandem</span>
+([2](zotero://open-pdf/library/items/6ZRSY3R8?page=2&annotation=G9RDQIVA))
+
+
+
+
+
+
+
+
+
+
+
+![research-notes/images/ingelsSmallscaleManufacturingNeoantigenencoding2022/image-2-x18-y38.png](research-notes/images/ingelsSmallscaleManufacturingNeoantigenencoding2022/image-2-x18-y38.png)
+
+Full process of mRNA manufacturing for 1 person.
+
+
+
+
+
+<span style="color:
+#FFF176;">
+(TMGNEO plasmid DNA [pDNA]), is generated to serve as a template for IVT of the mRNA. This takes approximately 1 week</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=NDRG6LDC))
+
+
+
+
+
+
+
+#pDNA
+
+
+
+
+<span style="color:
+#FFF176;">
+Next, the TMGNEO pDNA is linearized and purified. Linearization is a critical step in the mRNA production process, as incomplete linearization can give rise to long, aberrant mRNA transcripts</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=9WA3Z37H))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+If the linear plasmid meets pre-defined specifications, the process continues to the next step in which mRNA is transcribed by IVT (TMGNEO mRNA)</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=YHYAUE9K))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+linear plasmid is subsequently degraded by DNase treatment</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=UGKHNF9E))
+
+
+
+
+
+DeoxyriboNuclease (DNase) is an enzyme that degrades DNA.
+
+Once IVT is complete, the reaction mixture contains the newly synthesized mRNA and linearized pDNA.
+
+The linearized pDNA is no longer needed, so its broken down by DNase and then removed.
+
+
+#DNase
+
+
+
+
+<span style="color:
+#FFF176;">
+In the final step, the purified mRNA is filter-sterilized, aliquoted and stored. The mRNA production takes 2 days in total</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=5JBN7XR7))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+final TMGNEO mRNA product is subjected to an array of QC tests to evaluate the sterility, integrity, identity and purity, which takes another 10 days</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=RJ6SWWU3))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+mRNA is released and used for ex vivo loading of autologous monocyte-derived DCs (mo-DCs) to produce the final vaccine, MIDRIXNEO</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=GBXB2T8Q))
+
+
+
+
+
+autologous: derived from same patient who will receive the treatment.
+
+monocyte-derived: generated by differentiating monocytes collected from patient's blood.
+
+
+
+
+
+<span style="color:
+#FFF176;">
+full process, from the generation of the TMGNEO pDNA to the release of the TMGNEO mRNA, takes less than 3 weeks</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=DMH8QPS7))
+
+
+
+
+
+
 
 
 
