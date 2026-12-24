@@ -1,7 +1,7 @@
 ---
 published: "2022-02-01"
 added: "2026-12-20"
-modified: "2026-12-23"
+modified: "2026-12-24"
 authors: Joline Ingels, Laurenz De Cock, Rupert L. Mayer, Pam Devreker, Karin Weening, Kelly Heyns, Nele Lootens, Saskia De Smet, Marieke Brusseel, Stijn De Munter, Melissa Pille, Lore Billiet, Glenn Goetgeluk, Sarah Bonte, Hanne Jansen, Sandra Van Lint, Georges Leclercq, Tom Taghon, Björn Menten, Karim Vermaelen, Francis Impens, Bart Vandekerckhove
 abstract: "Messenger RNA (mRNA) has become a promising tool in therapeutic cancer vaccine strategies. Owing to its flexible design and rapid production, mRNA is an attractive antigen delivery format for cancer vaccines targeting mutated peptides expressed in a tumor—the so-called neoantigens. These neoantigens are rarely shared between patients, and inclusion of these antigens in a vaccine requires the production of individual batches of patient-tailored mRNA. The authors have developed MIDRIXNEO, a personalized mRNA-loaded dendritic cell vaccine targeting tumor neoantigens, which is currently being evaluated in a phase 1 clinical study in lung cancer patients. To facilitate this study, the authors set up a Good Manufacturing Practice (GMP)-compliant production process for the manufacture of small batches of personalized neoantigen-encoding mRNA. In this article, the authors describe the complete mRNA production process and the extensive quality assessment to which the mRNA is subjected. Validation runs have shown that the process delivers mRNA of reproducible, high quality. This process is now successfully applied for the production of neoantigen-encoding mRNA for the clinical evaluation of MIDRIXNEO. To the authors’ knowledge, this is the first time that a GMP-based production process of patient-tailored neoantigen mRNA has been described."
 ---
@@ -532,6 +532,7 @@ Full process of mRNA manufacturing for 1 person.
 
 
 
+TMG is the pDNA itself.
 
 
 #pDNA
@@ -641,6 +642,55 @@ full process, from the generation of the TMGNEO pDNA to the release of the TMGNE
 
 
 
+
+
+
+
+
+
+### Design and construction of a patient-tailored plasmid encoding a TMG of neoantigens
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+TMGNEO pDNA encoding a set of four to six neoantigens is designed and generated</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=2M7BZHZZ))
+
+
+
+
+
+
+
+
+
+
+<span style="color:
+#FFF176;">
+plasmid encodes a T7 promotor upstream of two serial 3’ human b-globin untranslated regions and a poly(A) tail of 120 adenosines for improved mRNA stability and translational efficiency in DCs</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=7XZVEJPG))
+
+
+
+
+
+
+
+#T7-promoter
+
+
+
+
+
+![research-notes/images/ingelsSmallscaleManufacturingNeoantigenencoding2022/image-3-x58-y246.png](research-notes/images/ingelsSmallscaleManufacturingNeoantigenencoding2022/image-3-x58-y246.png)
 
 
 
