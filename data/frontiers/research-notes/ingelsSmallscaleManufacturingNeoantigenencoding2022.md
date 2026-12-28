@@ -1,7 +1,7 @@
 ---
 published: "2022-02-01"
 added: "2026-12-20"
-modified: "2026-12-24"
+modified: "2026-12-28"
 authors: Joline Ingels, Laurenz De Cock, Rupert L. Mayer, Pam Devreker, Karin Weening, Kelly Heyns, Nele Lootens, Saskia De Smet, Marieke Brusseel, Stijn De Munter, Melissa Pille, Lore Billiet, Glenn Goetgeluk, Sarah Bonte, Hanne Jansen, Sandra Van Lint, Georges Leclercq, Tom Taghon, Björn Menten, Karim Vermaelen, Francis Impens, Bart Vandekerckhove
 abstract: "Messenger RNA (mRNA) has become a promising tool in therapeutic cancer vaccine strategies. Owing to its flexible design and rapid production, mRNA is an attractive antigen delivery format for cancer vaccines targeting mutated peptides expressed in a tumor—the so-called neoantigens. These neoantigens are rarely shared between patients, and inclusion of these antigens in a vaccine requires the production of individual batches of patient-tailored mRNA. The authors have developed MIDRIXNEO, a personalized mRNA-loaded dendritic cell vaccine targeting tumor neoantigens, which is currently being evaluated in a phase 1 clinical study in lung cancer patients. To facilitate this study, the authors set up a Good Manufacturing Practice (GMP)-compliant production process for the manufacture of small batches of personalized neoantigen-encoding mRNA. In this article, the authors describe the complete mRNA production process and the extensive quality assessment to which the mRNA is subjected. Validation runs have shown that the process delivers mRNA of reproducible, high quality. This process is now successfully applied for the production of neoantigen-encoding mRNA for the clinical evaluation of MIDRIXNEO. To the authors’ knowledge, this is the first time that a GMP-based production process of patient-tailored neoantigen mRNA has been described."
 ---
@@ -532,7 +532,7 @@ Full process of mRNA manufacturing for 1 person.
 
 
 
-TMG is the pDNA itself.
+TMG is the pDNA itself (part of it).
 
 
 #pDNA
@@ -689,10 +689,93 @@ plasmid encodes a T7 promotor upstream of two serial 3’ human b-globin untrans
 
 
 
+<span style="color:
+#FFF176;">
+poly(A) stretch is followed by a unique BspQI (New England Biolabs, Ipswich, MA, USA) restriction site</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=F67D5XNF))
+
+
+
+
+
+When the BspQI enzyme is added externally, it recognizes this site and cuts at a fixed distance outside the recognition sequence, to linearize the pDNA.
+
+
+
+
+
 
 ![research-notes/images/ingelsSmallscaleManufacturingNeoantigenencoding2022/image-3-x58-y246.png](research-notes/images/ingelsSmallscaleManufacturingNeoantigenencoding2022/image-3-x58-y246.png)
 
+T7 promoter enables T7 RNA polymerase and to recognize DNA and start making mRNA during IVT.
 
+3' human beta-globin UTR is an untranslated region naturally found at the 3' end of human b-globin mRNA.
+
+poly(A) tail has 120 adenosines.
+
+Signal peptide (SP) directs the newly synthesized protein into endoplasmic reticulum (ER).
+
+
+#beta-globin
+#BspQI
+#MITD
+#poly(A)-tail
+#T7-RNA-polymerase
+
+
+
+
+<span style="color:
+#FFF176;">
+vector also contains a kanamycin resistance gene for bacterial selection</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=6HPRDDB6))
+
+
+
+
+
+So that the bacteria without this gene would not grow in a medium containing kanamycin.
+
+Only the bacteria containing the pDNA would grow and multiply.
+
+
+#kanamycin
+
+
+
+
+<span style="color:
+#FFF176;">
+plasmid was modified with trafficking sequences for optimized routing to HLA class I and II processing pathways</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=8INQSK57))
+
+
+
+
+
+trafficking here means movement of proteins within different compartments of cell.
+
+
+
+
+
+<span style="color:
+#FFF176;">
+sequences encoding the signal peptide (SP) and transmembrane and cytosolic domain (major histocompatibility complex class I trafficking domain [MITD]) of HLA-B7 were introduced between the T7 promotor and first 3’ b-globin untranslated region sequence as an open reading frame</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=FYCSYE6N))
+
+
+
+
+
+Cytosol: jelly-like fluid inside the cell in which cellular machinery and organelles are suspended.
+
+Endoplasmic Reticulum (ER): network of interconnected membrane-bound tubes and flattened sacs inside cell.
+
+
+#cytosol
+#endoplasmic-reticulum
+#HLA-B7
 
 
 
