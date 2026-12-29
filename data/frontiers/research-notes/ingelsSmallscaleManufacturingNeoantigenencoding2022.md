@@ -1,7 +1,7 @@
 ---
 published: "2022-02-01"
 added: "2026-12-20"
-modified: "2026-12-28"
+modified: "2026-12-29"
 authors: Joline Ingels, Laurenz De Cock, Rupert L. Mayer, Pam Devreker, Karin Weening, Kelly Heyns, Nele Lootens, Saskia De Smet, Marieke Brusseel, Stijn De Munter, Melissa Pille, Lore Billiet, Glenn Goetgeluk, Sarah Bonte, Hanne Jansen, Sandra Van Lint, Georges Leclercq, Tom Taghon, Björn Menten, Karim Vermaelen, Francis Impens, Bart Vandekerckhove
 abstract: "Messenger RNA (mRNA) has become a promising tool in therapeutic cancer vaccine strategies. Owing to its flexible design and rapid production, mRNA is an attractive antigen delivery format for cancer vaccines targeting mutated peptides expressed in a tumor—the so-called neoantigens. These neoantigens are rarely shared between patients, and inclusion of these antigens in a vaccine requires the production of individual batches of patient-tailored mRNA. The authors have developed MIDRIXNEO, a personalized mRNA-loaded dendritic cell vaccine targeting tumor neoantigens, which is currently being evaluated in a phase 1 clinical study in lung cancer patients. To facilitate this study, the authors set up a Good Manufacturing Practice (GMP)-compliant production process for the manufacture of small batches of personalized neoantigen-encoding mRNA. In this article, the authors describe the complete mRNA production process and the extensive quality assessment to which the mRNA is subjected. Validation runs have shown that the process delivers mRNA of reproducible, high quality. This process is now successfully applied for the production of neoantigen-encoding mRNA for the clinical evaluation of MIDRIXNEO. To the authors’ knowledge, this is the first time that a GMP-based production process of patient-tailored neoantigen mRNA has been described."
 ---
@@ -707,18 +707,28 @@ When the BspQI enzyme is added externally, it recognizes this site and cuts at a
 
 ![research-notes/images/ingelsSmallscaleManufacturingNeoantigenencoding2022/image-3-x58-y246.png](research-notes/images/ingelsSmallscaleManufacturingNeoantigenencoding2022/image-3-x58-y246.png)
 
-T7 promoter enables T7 RNA polymerase and to recognize DNA and start making mRNA during IVT.
+T7 promoter enables T7 RNA polymerase which recognizes the DNA and start making mRNA during IVT.
 
 3' human beta-globin UTR is an untranslated region naturally found at the 3' end of human b-globin mRNA.
 
-poly(A) tail has 120 adenosines.
+poly(A) tail here has 120 adenosines.
+
+ORF: Open Reading Frame, a continuous nucleotide sequence that can be translated into a protein without encountering a stop codon until end.
+
+SP and MITD are added for better trafficking to HLA I and II antigen-processing pathways. 
 
 Signal peptide (SP) directs the newly synthesized protein into endoplasmic reticulum (ER).
 
+MITD = Transmembrane domain of HLA-B7 + Cytosolic domain of HLA-B7
 
+BamHI to allow in-frame insertion patient specific TMGNEO sequence.
+
+
+#BamHI
 #beta-globin
 #BspQI
 #MITD
+#ORF
 #poly(A)-tail
 #T7-RNA-polymerase
 
@@ -768,14 +778,42 @@ sequences encoding the signal peptide (SP) and transmembrane and cytosolic domai
 
 
 
+During the production and assembly of HLA-B7, it is embedded in the ER membrane.
+
+Note: HLA-B7 is a choice from then existing literature.
+
+3 domains in ER-Cytosol boundary:
+
+- Luminal domain: extends into ER lumen
+- Transmembrane domain: spans membrane
+- Cytosolic domain: extents into cytosol
+
 Cytosol: jelly-like fluid inside the cell in which cellular machinery and organelles are suspended.
 
 Endoplasmic Reticulum (ER): network of interconnected membrane-bound tubes and flattened sacs inside cell.
+
+Transmembrane domain: The portion of protein that passes through the membrane between ER and cytosol.
+
+Cytosolic domain: The portion of protein that sticks out into the cytosol
 
 
 #cytosol
 #endoplasmic-reticulum
 #HLA-B7
+
+
+
+
+<span style="color:
+#FFF176;">
+SP and MITD sequences were linked by a BamHI (New England Biolabs) restriction site, which is used for in-frame insertion of the TMGNEO</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=BQ2ERWDK))
+
+
+
+
+
+
 
 
 
