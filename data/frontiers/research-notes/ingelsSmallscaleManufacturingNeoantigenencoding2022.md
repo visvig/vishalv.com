@@ -1,7 +1,7 @@
 ---
 published: "2022-02-01"
 added: "2026-12-20"
-modified: "2026-12-29"
+modified: "2026-12-30"
 authors: Joline Ingels, Laurenz De Cock, Rupert L. Mayer, Pam Devreker, Karin Weening, Kelly Heyns, Nele Lootens, Saskia De Smet, Marieke Brusseel, Stijn De Munter, Melissa Pille, Lore Billiet, Glenn Goetgeluk, Sarah Bonte, Hanne Jansen, Sandra Van Lint, Georges Leclercq, Tom Taghon, Björn Menten, Karim Vermaelen, Francis Impens, Bart Vandekerckhove
 abstract: "Messenger RNA (mRNA) has become a promising tool in therapeutic cancer vaccine strategies. Owing to its flexible design and rapid production, mRNA is an attractive antigen delivery format for cancer vaccines targeting mutated peptides expressed in a tumor—the so-called neoantigens. These neoantigens are rarely shared between patients, and inclusion of these antigens in a vaccine requires the production of individual batches of patient-tailored mRNA. The authors have developed MIDRIXNEO, a personalized mRNA-loaded dendritic cell vaccine targeting tumor neoantigens, which is currently being evaluated in a phase 1 clinical study in lung cancer patients. To facilitate this study, the authors set up a Good Manufacturing Practice (GMP)-compliant production process for the manufacture of small batches of personalized neoantigen-encoding mRNA. In this article, the authors describe the complete mRNA production process and the extensive quality assessment to which the mRNA is subjected. Validation runs have shown that the process delivers mRNA of reproducible, high quality. This process is now successfully applied for the production of neoantigen-encoding mRNA for the clinical evaluation of MIDRIXNEO. To the authors’ knowledge, this is the first time that a GMP-based production process of patient-tailored neoantigen mRNA has been described."
 ---
@@ -813,6 +813,50 @@ SP and MITD sequences were linked by a BamHI (New England Biolabs) restriction s
 
 
 
+
+
+
+
+
+<span style="color:
+#FFF176;">
+TMGNEO, the neoantigens are encoded in minigenes as 25mer peptides, which contain the mutated amino acid in the central position flanked bilaterally by 12 amino acids of the wild-type sequence</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=2BBRXVNH))
+
+
+
+
+
+1 minigene: DNA sequence encoding the 25 mer.
+
+wild-type 25mer is normal.
+
+mutated 25mer is neoantigen containing.
+
+
+
+
+
+<span style="color:
+#FFF176;">
+Up to six minigenes are concatenated and connected by 10-mer glycine serine linker sequences to create a tandem construct</span>
+([3](zotero://open-pdf/library/items/6ZRSY3R8?page=3&annotation=AS8GGGPN))
+
+
+
+
+
+
+
+
+
+
+
+![research-notes/images/ingelsSmallscaleManufacturingNeoantigenencoding2022/image-3-x58-y105.png](research-notes/images/ingelsSmallscaleManufacturingNeoantigenencoding2022/image-3-x58-y105.png)
+
+GS: Glycine-Serine Linker
+
+5 minigenes here.
 
 
 
